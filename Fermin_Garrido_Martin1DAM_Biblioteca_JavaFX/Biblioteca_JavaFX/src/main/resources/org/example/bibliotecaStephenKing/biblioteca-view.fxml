@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="650.0" prefWidth="1050.0" minHeight="600.0" minWidth="850.0"
+            stylesheets="@styles.css" styleClass="fondo-pantalla"
+            xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.bibliotecaStephenKing.controller.BibliotecaViewController">
+    <children>
+
+        <BorderPane style="-fx-background-color: rgba(245, 238, 219, 0.92); -fx-background-radius: 20; -fx-border-color: #4A372F; -fx-border-width: 2; -fx-border-radius: 20;"
+                    AnchorPane.bottomAnchor="30.0" AnchorPane.leftAnchor="30.0" AnchorPane.rightAnchor="30.0" AnchorPane.topAnchor="30.0">
+
+            <padding>
+                <Insets bottom="25.0" left="25.0" right="25.0" top="25.0" />
+            </padding>
+
+            <top>
+                <Label text="BIBLIOTECA STEPHEN KING" BorderPane.alignment="CENTER">
+                    <font><Font name="System Bold" size="36.0" /></font>
+                    <style>-fx-text-fill: #4A372F; -fx-padding: 0 0 25 0;</style>
+                </Label>
+            </top>
+
+            <center>
+                <HBox spacing="30.0" BorderPane.alignment="CENTER">
+                    <children>
+
+                        <VBox prefWidth="230.0">
+                            <children>
+                                <Button fx:id="btnVerCatalogo" maxWidth="Infinity" styleClass="boton-marron" text="Ver Catálogo" />
+                                <Region VBox.vgrow="ALWAYS" />
+                                <Button fx:id="btnVerFavoritos" maxWidth="Infinity" styleClass="boton-marron" text="Mis Favoritos" />
+                                <Region VBox.vgrow="ALWAYS" />
+                                <Button fx:id="btnAgregarFavorito" maxWidth="Infinity" styleClass="boton-marron" text="Agregar a Favoritos" />
+                                <Region VBox.vgrow="ALWAYS" />
+                                <Button fx:id="btnBorrarFavorito" maxWidth="Infinity" styleClass="boton-marron" text="Borrar Favorito" />
+                                <Region VBox.vgrow="ALWAYS" />
+                                <Button fx:id="btnResetFavoritos" maxWidth="Infinity" styleClass="boton-marron" text="Limpiar Favoritos" />
+                                <Region VBox.vgrow="ALWAYS" />
+                                <Button fx:id="btnSincronizar" maxWidth="Infinity" styleClass="boton-marron" text="Sincronizar API" />
+                                <Region VBox.vgrow="ALWAYS" />
+                                <Button fx:id="btnResetCatalogo" maxWidth="Infinity" styleClass="boton-marron" text="Reiniciar Catálogo" />
+
+                                <Region VBox.vgrow="ALWAYS" />
+                                <Region VBox.vgrow="ALWAYS" />
+
+                                <Button fx:id="btnCerrar" maxWidth="Infinity" styleClass="boton-rojo" text="Guardar y Salir" />
+                            </children>
+                        </VBox>
+
+                        <ListView fx:id="listaLibrosVisor" HBox.hgrow="ALWAYS"
+                                  style="-fx-background-color: transparent; -fx-control-inner-background: #FDF5E6; -fx-background-radius: 15; -fx-border-color: #4A372F; -fx-border-width: 1.5; -fx-border-radius: 15;" />
+                    </children>
+                </HBox>
+            </center>
+
+            <bottom>
+                <Label fx:id="lblMensajes" text="Esperando acción..." BorderPane.alignment="CENTER">
+                    <style>-fx-text-fill: #4A372F; -fx-font-style: italic; -fx-font-size: 16px; -fx-padding: 20 0 0 0;</style>
+                </Label>
+            </bottom>
+
+        </BorderPane>
+    </children>
+</AnchorPane>

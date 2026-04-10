@@ -1,0 +1,53 @@
+/* ========================================================================================
+ * GUÍA DE ESTUDIO: HOJA DE ESTILOS CSS
+ * ========================================================================================
+ * Aquí es donde se define toda la capa de presentación (colores, tamaños, efectos).
+ * Separar esto del código Java es el patrón de diseño correcto. JavaFX aplicará
+ * automáticamente los efectos :hover y :pressed sin necesidad de programarlos en Java.
+ * ======================================================================================== */
+
+
+/* EL FONDO DE PANTALLA INFALIBLE */
+.fondo-pantalla {
+    -fx-background-image: url("libreria.jpg");
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+}
+
+
+/* ESTILOS PARA LOS BOTONES DEL MENÚ (Marrones) */
+.boton-marron {
+    -fx-background-color: #4A372F;
+    -fx-text-fill: #EEDC82;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 12;
+}
+
+.boton-marron:hover {
+    -fx-background-color: #5C4538;
+}
+
+.boton-marron:pressed {
+    -fx-background-color: #7A5C4A;
+    -fx-text-fill: white;
+}
+
+/* ESTILOS PARA EL BOTÓN DE SALIR (Rojos) */
+.boton-rojo {
+    -fx-background-color: #8B0000;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+    -fx-padding: 12;
+}
+
+.boton-rojo:hover {
+    -fx-background-color: #A52A2A;
+}
+
+.boton-rojo:pressed {
+    -fx-background-color: #FF4500;
+}
+
+
